@@ -1,0 +1,17 @@
+{
+  "name": "seespan-trades-builder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone builder that parses official congressional Periodic Transaction Reports (PTRs) into the trades.json the SeeSpan extension reads. No secrets, no API keys — only public disclosure data.",
+  "bin": {
+    "build-trades": "src/build.mjs"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,14 @@
+# Secrets — build-time API keys (never commit)
+.env
+
+# Build caches (downloaded PTR PDFs/HTML — large, reproducible)
+**/cache/
+
+# Superseded per-builder output (canonical hosted output is repo-root data/)
+trades/out/
+
+# Node tooling
+node_modules/
+
+# macOS
+.DS_Store

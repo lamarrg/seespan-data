@@ -1,0 +1,15 @@
+{
+  "name": "seespan-data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone data pipeline for the SeeSpan extension. Builds the trades.json and contributions.json datasets the extension reads, from official public disclosures (House Clerk + Senate eFD PTRs) and the FEC OpenFEC API. Output lives in data/ and is served to the extension via CDN.",
+  "scripts": {
+    "build:trades": "node trades/src/build.mjs",
+    "build:contributions": "node contributions/build-contributions.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
