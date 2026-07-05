@@ -49,6 +49,18 @@
     { "range": [3500, 3569], "sector": "Industrials & Manufacturing" },
     { "range": [3580, 3599], "sector": "Industrials & Manufacturing" },
     { "range": [3600, 3699], "sector": "Industrials & Manufacturing" },
-    { "range": [2820, 2899], "sector": "Industrials & Manufacturing" }
+    { "range": [2820, 2899], "sector": "Industrials & Manufacturing" },
+    { "range": [2300, 2399], "sector": "Retail & Consumer" },
+    { "range": [2500, 2599], "sector": "Retail & Consumer" },
+    { "range": [3021, 3021], "sector": "Retail & Consumer" },
+    { "range": [3100, 3199], "sector": "Retail & Consumer" },
+    { "range": [3743, 3743], "sector": "Transportation" },
+    { "range": [3820, 3825], "sector": "Industrials & Manufacturing" },
+    { "range": [3827, 3829], "sector": "Industrials & Manufacturing" },
+    { "range": [4610, 4619], "sector": "Oil & Gas / Energy" },
+    { "range": [5122, 5122], "sector": "Pharma & Health" },
+    { "range": [7310, 7319], "sector": "Telecom & Media" },
+    { "range": [7320, 7329], "sector": "Banking & Finance" },
+    { "range": [7900, 7999], "sector": "Telecom & Media" }
   ]
 }

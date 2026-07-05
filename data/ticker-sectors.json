@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-07-05T22:04:36.613Z",
+  "generated_at": "2026-07-05T22:13:19.011Z",
   "source": "SEC EDGAR (company_tickers.json + data.sec.gov submissions SIC), rolled up to policy sectors via seespan-data/sectors/sic-sectors.json; manual gap-fill in manual-tickers.json.",
-  "ticker_count": 505,
+  "ticker_count": 547,
   "tickers": {
     "AA": {
       "sector": "Materials & Mining",
@@ -137,6 +137,11 @@
       "sector": "Big Tech / Software",
       "sic": "3674",
       "name": "ADVANCED MICRO DEVICES INC"
+    },
+    "AME": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3823",
+      "name": "AMETEK INC/"
     },
     "AMGN": {
       "sector": "Pharma & Health",
@@ -513,10 +518,20 @@
       "sic": "2080",
       "name": "Vita Coco Company, Inc."
     },
+    "CODI": {
+      "sector": "Retail & Consumer",
+      "sic": "2510",
+      "name": "Compass Diversified Holdings"
+    },
     "COF": {
       "sector": "Banking & Finance",
       "sic": "6021",
       "name": "CAPITAL ONE FINANCIAL CORP"
+    },
+    "COHR": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3827",
+      "name": "COHERENT CORP."
     },
     "COIN": {
       "sector": "Banking & Finance",
@@ -537,6 +552,11 @@
       "sector": "Oil & Gas / Energy",
       "sic": "2911",
       "name": "CONOCOPHILLIPS"
+    },
+    "COR": {
+      "sector": "Pharma & Health",
+      "sic": "5122",
+      "name": "Cencora, Inc."
     },
     "COST": {
       "sector": "Retail & Consumer",
@@ -668,6 +688,21 @@
       "sic": "1531",
       "name": "HORTON D R INC /DE/"
     },
+    "DHR": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3823",
+      "name": "DANAHER CORP /DE/"
+    },
+    "DINO": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "4610",
+      "name": "HF Sinclair Corp"
+    },
+    "DIS": {
+      "sector": "Telecom & Media",
+      "sic": "7990",
+      "name": "Walt Disney Co"
+    },
     "DLTR": {
       "sector": "Retail & Consumer",
       "sic": "5331",
@@ -753,6 +788,11 @@
       "sic": "6500",
       "name": "Ellington Financial Inc."
     },
+    "EFX": {
+      "sector": "Banking & Finance",
+      "sic": "7320",
+      "name": "EQUIFAX INC"
+    },
     "EG": {
       "sector": "Insurance",
       "sic": "6331",
@@ -762,6 +802,11 @@
       "sector": "Real Estate & Construction",
       "sic": "1731",
       "name": "EMCOR Group, Inc."
+    },
+    "ENB": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "4610",
+      "name": "ENBRIDGE INC"
     },
     "ENBP": {
       "sector": "Banking & Finance",
@@ -878,6 +923,16 @@
       "sic": "4011",
       "name": "FTAI Infrastructure Inc."
     },
+    "FIS": {
+      "sector": "Banking & Finance",
+      "name": "Fidelity National Information Services",
+      "sic": null
+    },
+    "FISV": {
+      "sector": "Banking & Finance",
+      "name": "Fiserv",
+      "sic": null
+    },
     "FITB": {
       "sector": "Banking & Finance",
       "sic": "6022",
@@ -963,6 +1018,11 @@
       "sic": "6022",
       "name": "GLACIER BANCORP, INC."
     },
+    "GD": {
+      "sector": "Defense & Aerospace",
+      "name": "General Dynamics",
+      "sic": null
+    },
     "GDDY": {
       "sector": "Big Tech / Software",
       "sic": "7373",
@@ -987,6 +1047,11 @@
       "sector": "Industrials & Manufacturing",
       "sic": "3600",
       "name": "GE Vernova Inc."
+    },
+    "GIL": {
+      "sector": "Retail & Consumer",
+      "sic": "2300",
+      "name": "Gildan Activewear Inc."
     },
     "GILD": {
       "sector": "Pharma & Health",
@@ -1033,6 +1098,11 @@
       "sic": "7370",
       "name": "Alphabet Inc."
     },
+    "GPN": {
+      "sector": "Banking & Finance",
+      "name": "Global Payments",
+      "sic": null
+    },
     "GPOR": {
       "sector": "Oil & Gas / Energy",
       "sic": "1311",
@@ -1072,6 +1142,11 @@
       "sector": "Banking & Finance",
       "sic": "6029",
       "name": "HDFC BANK LTD"
+    },
+    "HII": {
+      "sector": "Defense & Aerospace",
+      "name": "Huntington Ingalls Industries",
+      "sic": null
     },
     "HLI": {
       "sector": "Banking & Finance",
@@ -1158,6 +1233,11 @@
       "sic": "6200",
       "name": "Intercontinental Exchange, Inc."
     },
+    "ICLR": {
+      "sector": "Pharma & Health",
+      "name": "ICON plc",
+      "sic": null
+    },
     "ICON": {
       "sector": "Transportation",
       "sic": "4412",
@@ -1212,6 +1292,11 @@
       "sector": "Big Tech / Software",
       "sic": "7373",
       "name": "IonQ, Inc."
+    },
+    "IQV": {
+      "sector": "Pharma & Health",
+      "name": "IQVIA Holdings",
+      "sic": null
     },
     "IR": {
       "sector": "Industrials & Manufacturing",
@@ -1293,6 +1378,11 @@
       "sic": "2030",
       "name": "Kraft Heinz Co"
     },
+    "KLAC": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3827",
+      "name": "KLA CORP"
+    },
     "KMI": {
       "sector": "Utilities",
       "sic": "4922",
@@ -1368,6 +1458,16 @@
       "sic": "2834",
       "name": "ELI LILLY & Co"
     },
+    "LLYVA": {
+      "sector": "Telecom & Media",
+      "sic": "7900",
+      "name": "Liberty Live Holdings, Inc."
+    },
+    "LLYVK": {
+      "sector": "Telecom & Media",
+      "sic": "7900",
+      "name": "Liberty Live Holdings, Inc."
+    },
     "LMT": {
       "sector": "Defense & Aerospace",
       "sic": "3760",
@@ -1393,6 +1493,11 @@
       "sic": "3559",
       "name": "LAM RESEARCH CORP"
     },
+    "LULU": {
+      "sector": "Retail & Consumer",
+      "sic": "2300",
+      "name": "lululemon athletica inc."
+    },
     "LUV": {
       "sector": "Transportation",
       "sic": "4512",
@@ -1403,6 +1508,21 @@
       "sic": "2860",
       "name": "LyondellBasell Industries N.V."
     },
+    "LYV": {
+      "sector": "Telecom & Media",
+      "sic": "7900",
+      "name": "Live Nation Entertainment, Inc."
+    },
+    "LZB": {
+      "sector": "Retail & Consumer",
+      "sic": "2510",
+      "name": "LA-Z-BOY INC"
+    },
+    "MA": {
+      "sector": "Banking & Finance",
+      "name": "Mastercard",
+      "sic": null
+    },
     "MBFJF": {
       "sector": "Banking & Finance",
       "sic": "6029",
@@ -1412,6 +1532,11 @@
       "sector": "Retail & Consumer",
       "sic": "5812",
       "name": "MCDONALDS CORP"
+    },
+    "MCK": {
+      "sector": "Pharma & Health",
+      "sic": "5122",
+      "name": "MCKESSON CORP"
     },
     "MDB": {
       "sector": "Big Tech / Software",
@@ -1427,6 +1552,11 @@
       "sector": "Pharma & Health",
       "sic": "3845",
       "name": "Medtronic plc"
+    },
+    "MEDP": {
+      "sector": "Pharma & Health",
+      "name": "Medpace Holdings",
+      "sic": null
     },
     "META": {
       "sector": "Big Tech / Software",
@@ -1583,6 +1713,11 @@
       "sic": "6798",
       "name": "NATIONAL HEALTH INVESTORS INC"
     },
+    "NKE": {
+      "sector": "Retail & Consumer",
+      "sic": "3021",
+      "name": "NIKE, Inc."
+    },
     "NOC": {
       "sector": "Defense & Aerospace",
       "sic": "3812",
@@ -1667,6 +1802,16 @@
       "sector": "Utilities",
       "sic": "4923",
       "name": "ONEOK INC /NEW/"
+    },
+    "OMC": {
+      "sector": "Telecom & Media",
+      "sic": "7311",
+      "name": "OMNICOM GROUP INC."
+    },
+    "ONON": {
+      "sector": "Retail & Consumer",
+      "sic": "3021",
+      "name": "On Holding AG"
     },
     "OPEN": {
       "sector": "Real Estate & Construction",
@@ -1823,6 +1968,11 @@
       "sic": "7372",
       "name": "PTC INC."
     },
+    "PVH": {
+      "sector": "Retail & Consumer",
+      "sic": "2320",
+      "name": "PVH CORP. /DE/"
+    },
     "PWP": {
       "sector": "Banking & Finance",
       "sic": "6199",
@@ -1832,6 +1982,11 @@
       "sector": "Real Estate & Construction",
       "sic": "1731",
       "name": "QUANTA SERVICES, INC."
+    },
+    "PYPL": {
+      "sector": "Banking & Finance",
+      "name": "PayPal Holdings",
+      "sic": null
     },
     "QCOM": {
       "sector": "Big Tech / Software",
@@ -1892,6 +2047,11 @@
       "sector": "Automotive",
       "name": "Renault S.A.",
       "sic": null
+    },
+    "ROP": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3823",
+      "name": "ROPER TECHNOLOGIES INC"
     },
     "RPM": {
       "sector": "Industrials & Manufacturing",
@@ -1982,6 +2142,11 @@
       "sector": "Telecom & Media",
       "name": "SoftBank Group Corp.",
       "sic": null
+    },
+    "SGI": {
+      "sector": "Retail & Consumer",
+      "sic": "2510",
+      "name": "SOMNIGROUP INTERNATIONAL INC."
     },
     "SHAK": {
       "sector": "Retail & Consumer",
@@ -2098,6 +2263,11 @@
       "sic": "6798",
       "name": "SIMON PROPERTY GROUP INC."
     },
+    "SPGI": {
+      "sector": "Banking & Finance",
+      "sic": "7320",
+      "name": "S&P Global Inc."
+    },
     "SPOT": {
       "sector": "Telecom & Media",
       "sic": "4832",
@@ -2107,6 +2277,11 @@
       "sector": "Big Tech / Software",
       "sic": "7372",
       "name": "SS&C Technologies Holdings Inc"
+    },
+    "ST": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3823",
+      "name": "Sensata Technologies Holding plc"
     },
     "STE": {
       "sector": "Pharma & Health",
@@ -2228,6 +2403,11 @@
       "sic": "5651",
       "name": "TJX COMPANIES INC /DE/"
     },
+    "TMO": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3829",
+      "name": "THERMO FISHER SCIENTIFIC INC."
+    },
     "TMUS": {
       "sector": "Telecom & Media",
       "sic": "4812",
@@ -2238,10 +2418,20 @@
       "sic": "3841",
       "name": "TANDEM DIABETES CARE INC"
     },
+    "TPR": {
+      "sector": "Retail & Consumer",
+      "sic": "3100",
+      "name": "TAPESTRY, INC."
+    },
     "TRGP": {
       "sector": "Utilities",
       "sic": "4922",
       "name": "Targa Resources Corp."
+    },
+    "TRMB": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3829",
+      "name": "TRIMBLE INC."
     },
     "TROW": {
       "sector": "Banking & Finance",
@@ -2308,6 +2498,11 @@
       "sic": "7372",
       "name": "TYLER TECHNOLOGIES INC"
     },
+    "UA": {
+      "sector": "Retail & Consumer",
+      "sic": "2300",
+      "name": "Under Armour, Inc."
+    },
     "UAL": {
       "sector": "Transportation",
       "sic": "4512",
@@ -2343,6 +2538,11 @@
       "sic": "2090",
       "name": "Utz Brands, Inc."
     },
+    "V": {
+      "sector": "Banking & Finance",
+      "name": "Visa",
+      "sic": null
+    },
     "VCYT": {
       "sector": "Pharma & Health",
       "sic": "8071",
@@ -2372,6 +2572,11 @@
       "sector": "Oil & Gas / Energy",
       "sic": "2911",
       "name": "VALERO ENERGY CORP/TX"
+    },
+    "VLTO": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3825",
+      "name": "Veralto Corp"
     },
     "VLY": {
       "sector": "Banking & Finance",
@@ -2437,6 +2642,11 @@
       "sector": "Retail & Consumer",
       "sic": "5961",
       "name": "Wayfair Inc."
+    },
+    "WAB": {
+      "sector": "Transportation",
+      "sic": "3743",
+      "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP"
     },
     "WAT": {
       "sector": "Pharma & Health",

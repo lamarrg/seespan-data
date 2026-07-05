@@ -17,6 +17,17 @@
     "TCTZF": { "sector": "Big Tech / Software", "name": "Tencent Holdings Limited" },
     "THLEF": { "sector": "Defense & Aerospace", "name": "Thales S.A." },
     "WTSHF": { "sector": "Industrials & Manufacturing", "name": "Wartsila Corporation" },
-    "XIACF": { "sector": "Big Tech / Software", "name": "Xiaomi Corporation" }
+    "XIACF": { "sector": "Big Tech / Software", "name": "Xiaomi Corporation" },
+    "GD":   { "sector": "Defense & Aerospace", "name": "General Dynamics" },
+    "HII":  { "sector": "Defense & Aerospace", "name": "Huntington Ingalls Industries" },
+    "V":    { "sector": "Banking & Finance", "name": "Visa" },
+    "MA":   { "sector": "Banking & Finance", "name": "Mastercard" },
+    "PYPL": { "sector": "Banking & Finance", "name": "PayPal Holdings" },
+    "FIS":  { "sector": "Banking & Finance", "name": "Fidelity National Information Services" },
+    "FISV": { "sector": "Banking & Finance", "name": "Fiserv" },
+    "GPN":  { "sector": "Banking & Finance", "name": "Global Payments" },
+    "IQV":  { "sector": "Pharma & Health", "name": "IQVIA Holdings" },
+    "ICLR": { "sector": "Pharma & Health", "name": "ICON plc" },
+    "MEDP": { "sector": "Pharma & Health", "name": "Medpace Holdings" }
   }
 }
