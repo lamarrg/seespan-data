@@ -1,0 +1,7050 @@
+{
+  "generated_at": "2026-07-05T21:38:42.629Z",
+  "source": "unitedstates/congress-legislators committee-membership-current + committees-current (public domain); sectors from seespan-data/sectors/committee-sectors.json.",
+  "member_count": 443,
+  "members": {
+    "B001236": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Chairman",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "M000355": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "H001061": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      }
+    ],
+    "E000295": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001079": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      }
+    ],
+    "M001198": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "T000278": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "J000312": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      }
+    ],
+    "G000386": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "T000250": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Ex Officio",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "F000463": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "M000934": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "K000367": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Ranking Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "B001267": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001203": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "D000563": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "B001288": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "L000570": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "W000790": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "W000800": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "F000479": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "S001150": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "S001208": [
+      {
+        "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+        "code": "SSAF",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000437": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Chairman",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Ex Officio",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001095": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Chairman",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "R000605": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001198": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "C001096": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "S001217": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001305": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001227": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "B001299": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001232": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "M001244": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "R000122": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Ranking Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Ex Officio",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001181": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000555": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001277": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001042": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      }
+    ],
+    "K000384": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000383": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000817": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Ranking Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "P000595": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "D000622": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "R000608": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "K000377": [
+      {
+        "committee": "Senate Committee on Armed Services",
+        "code": "SSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001184": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Chairman",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C000880": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Chairman",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "T000476": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000393": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "H000601": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "L000571": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "B001319": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "R000618": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "M001242": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "M001243": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      }
+    ],
+    "W000805": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Vice Chairman",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "V000128": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "C001113": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000394": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "G000574": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      }
+    ],
+    "B001303": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "A000382": [
+      {
+        "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+        "code": "SSBK",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001098": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Chairman",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "B001243": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "Y000064": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001114": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "C001047": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Chairman",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "C000127": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Ranking Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001194": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      }
+    ],
+    "M000133": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001230": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H000273": [
+      {
+        "committee": "Senate Committee on Commerce, Science, and Transportation",
+        "code": "SSCM",
+        "role": "Member",
+        "sectors": [
+          "Telecom & Media",
+          "Transportation",
+          "Big Tech / Software",
+          "Automotive"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "L000577": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Chairman",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      }
+    ],
+    "B001261": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "R000584": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "D000618": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001075": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Chairman",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001153": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H001046": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Ranking Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000779": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Ranking Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "P000145": [
+      {
+        "committee": "Senate Committee on Energy and Natural Resources",
+        "code": "SSEG",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Utilities"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "G000359": [
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "H001104": [
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "W000802": [
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Ranking Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S000033": [
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Ranking Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001176": [
+      {
+        "committee": "Senate Committee on Environment and Public Works",
+        "code": "SSEV",
+        "role": "Member",
+        "sectors": [
+          "Utilities",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "C001056": [
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "L000575": [
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "J000293": [
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H001076": [
+      {
+        "committee": "Senate Committee on Finance",
+        "code": "SSFI",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "P000603": [
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001035": [
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001089": [
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "A000383": [
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001111": [
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001169": [
+      {
+        "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+        "code": "SSHR",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "O000174": [
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S000148": [
+      {
+        "committee": "Senate Select Committee on Intelligence",
+        "code": "SLIN",
+        "role": "Ex Officio",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000821": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Chair",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "H001068": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Ranking Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "W000804": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Vice Chair",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "N000191": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "M001177": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "L000273": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "G000565": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "S001218": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "R000600": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "H001094": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "W000806": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001223": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "F000469": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "G000592": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001212": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001241": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "T000165": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "D000635": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "B000825": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "H001103": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "B000668": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "R000621": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "K000399": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "A000381": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "H001095": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "E000301": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001129": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000605": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "H001096": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "R000620": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "A000369": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "G000606": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "W000798": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Chair",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "D000624": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "E000235": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S001200": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "M001228": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "B001285": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001240": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "L000590": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      }
+    ],
+    "C001137": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001323": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001100": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "K000403": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "D000634": [
+      {
+        "committee": "House Committee on Natural Resources",
+        "code": "HSII",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Materials & Mining"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000546": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Chair",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "L000560": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Ranking Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "C001087": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Vice Chair",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Chairman",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "N000147": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "N000002": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001184": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000559": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "P000605": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "J000288": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "B001291": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Chair",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001072": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "R000603": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "T000468": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "B001295": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "M001199": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "W000808": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "D000623": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001309": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "C001112": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "J000301": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "S001211": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "V000133": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "D000629": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "N000026": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000586": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M000871": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "P000614": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "O000086": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001196": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001316": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S001159": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "R000579": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "Y000067": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001223": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "F000480": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001221": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "W000829": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "F000477": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001321": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "D000530": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000598": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "B001327": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "P000621": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001237": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "S001229": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "F000483": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000602": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "T000490": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "F000481": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "K000405": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "F000476": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "K000404": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "O000177": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "P000622": [
+      {
+        "committee": "House Committee on Transportation and Infrastructure",
+        "code": "HSPW",
+        "role": "Member",
+        "sectors": [
+          "Transportation",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "L000397": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Ranking Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000814": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "B001278": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001307": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "S001215": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "R000305": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "O000019": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "S001226": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "F000459": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "I000056": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "T000478": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "A000380": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "F000472": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001230": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001218": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001238": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000830": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001224": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001101": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001232": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "B001325": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "R000622": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "M001245": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001099": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "F000454": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "V000139": [
+      {
+        "committee": "House Committee on Science, Space, and Technology",
+        "code": "HSSY",
+        "role": "Member",
+        "sectors": [
+          "Big Tech / Software",
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "T000467": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Chair",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001119": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Ranking Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "L000491": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S001189": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Vice Chair",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001059": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "M000312": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "D000616": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "A000370": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H001081": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000388": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001313": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "B001298": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "D000230": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "T000487": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001315": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "F000446": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001225": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001211": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "V000136": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001212": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "J000309": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "C001039": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "T000488": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "F000475": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "R000612": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "J000304": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "D000594": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "V000138": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "N000193": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "V000135": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001231": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "N000189": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "P000597": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "M001233": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H001102": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "V000129": [
+      {
+        "committee": "House Committee on Agriculture",
+        "code": "HSAG",
+        "role": "Member",
+        "sectors": [
+          "Agriculture & Food"
+        ]
+      }
+    ],
+    "R000575": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Chair",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S000510": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Ranking Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000795": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001069": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "T000463": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "N000188": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001196": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000389": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "K000375": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001085": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001121": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001301": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "J000305": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "F000246": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000593": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M000194": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "L000603": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001219": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001123": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001216": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000604": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000589": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001077": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "T000491": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "M001239": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001324": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001136": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001228": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001098": [
+      {
+        "committee": "House Committee on Armed Services",
+        "code": "HSAS",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "G000558": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Chair",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "P000034": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Ranking Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "L000566": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "D000197": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "G000568": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "S001145": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "B001257": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "M001163": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "H001067": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "C001066": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "C001103": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "T000469": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "P000609": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "C001067": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "D000628": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Vice Chair",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "R000599": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "C001120": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "P000608": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "J000302": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "V000131": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "A000372": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000385": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "B001306": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "B001300": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "P000048": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "S001216": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "H001086": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "T000482": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "M001215": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "F000468": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "O000172": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "A000148": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "J000307": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "C001125": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "M001226": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "H001093": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "M001225": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "F000478": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "L000601": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "L000597": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "M001227": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "L000600": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "K000398": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "R000619": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "E000300": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "G000601": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "F000482": [
+      {
+        "committee": "House Committee on Energy and Commerce",
+        "code": "HSIF",
+        "role": "Member",
+        "sectors": [
+          "Oil & Gas / Energy",
+          "Telecom & Media",
+          "Pharma & Health",
+          "Big Tech / Software"
+        ]
+      }
+    ],
+    "S001195": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Chair",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "N000015": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Ranking Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001260": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "D000399": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001172": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "T000460": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000376": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "L000557": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001183": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "D000096": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "L000585": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001156": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "A000375": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001185": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "E000298": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "D000617": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001199": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001080": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H001082": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001160": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001205": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001296": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001210": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001292": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "K000392": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "E000296": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "F000466": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "S001190": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001214": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "P000613": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "G000585": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "F000470": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H001066": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001213": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "P000610": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      },
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "V000134": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S001201": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M000317": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001126": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001222": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001314": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001224": [
+      {
+        "committee": "House Committee on Ways and Means",
+        "code": "HSWM",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "H001047": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Ranking Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "C001091": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "K000391": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "B001287": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "H001072": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Chair",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000583": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "W000812": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      },
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "Q000023": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001118": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "C001068": [
+      {
+        "committee": "House Permanent Select Committee on Intelligence",
+        "code": "HLIG",
+        "role": "Member",
+        "sectors": [
+          "Defense & Aerospace"
+        ]
+      }
+    ],
+    "W000187": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Ranking Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "V000081": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S000250": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S000344": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "H001058": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001137": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "B001282": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "L000562": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "W000816": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000553": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "E000294": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "C001061": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "L000583": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "D000626": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "B001281": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S001213": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "V000130": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "T000480": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S001188": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000581": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "N000190": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "C001117": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001204": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "P000617": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "K000397": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "T000481": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "D000032": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "T000486": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000597": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "G000587": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "F000471": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "W000788": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "F000474": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "P000620": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "L000599": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "F000110": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "B001326": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "O000175": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "L000607": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001136": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      },
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "S000168": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "M001236": [
+      {
+        "committee": "House Committee on Financial Services",
+        "code": "HSBA",
+        "role": "Member",
+        "sectors": [
+          "Banking & Finance",
+          "Insurance",
+          "Real Estate & Construction"
+        ]
+      }
+    ],
+    "S000185": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Ranking Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "F000450": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "G000576": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "T000472": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001108": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001208": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "O000173": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "L000595": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "C001131": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "L000602": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "M001230": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "B001322": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ],
+    "F000484": [
+      {
+        "committee": "House Committee on Education and Workforce",
+        "code": "HSED",
+        "role": "Member",
+        "sectors": [
+          "Pharma & Health"
+        ]
+      }
+    ]
+  }
+}
