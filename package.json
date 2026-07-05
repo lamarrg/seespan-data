@@ -7,6 +7,8 @@
   "scripts": {
     "build:trades": "node trades/src/build.mjs",
     "build:contributions": "node contributions/build-contributions.mjs",
+    "build:committees": "node committees/build-committees.mjs",
+    "build:sectors": "node sectors/build-sectors.mjs",
     "test": "node --test"
   },
   "engines": {
