@@ -1,0 +1,24 @@
+{
+  "note": "Curated map: committee thomas_id -> policy sectors it has jurisdiction over. Full committees only (subcommittee codes like SSAF13 roll up to their parent by prefix in the builder). Conservative on purpose: a committee is listed under a sector only where its jurisdiction is clear. Auditable against each committee's published jurisdiction.",
+  "committees": {
+    "HSAG": ["Agriculture & Food"],
+    "SSAF": ["Agriculture & Food"],
+    "HSAS": ["Defense & Aerospace"],
+    "SSAS": ["Defense & Aerospace"],
+    "HLIG": ["Defense & Aerospace"],
+    "SLIN": ["Defense & Aerospace"],
+    "HSBA": ["Banking & Finance", "Insurance", "Real Estate & Construction"],
+    "SSBK": ["Banking & Finance", "Insurance", "Real Estate & Construction"],
+    "HSIF": ["Oil & Gas / Energy", "Telecom & Media", "Pharma & Health", "Big Tech / Software"],
+    "SSEG": ["Oil & Gas / Energy", "Utilities"],
+    "SSCM": ["Telecom & Media", "Transportation", "Big Tech / Software", "Automotive"],
+    "HSPW": ["Transportation", "Real Estate & Construction"],
+    "HSII": ["Oil & Gas / Energy", "Materials & Mining"],
+    "SSEV": ["Utilities", "Materials & Mining"],
+    "HSSY": ["Big Tech / Software", "Defense & Aerospace"],
+    "SSFI": ["Banking & Finance", "Pharma & Health"],
+    "HSWM": ["Banking & Finance", "Pharma & Health"],
+    "SSHR": ["Pharma & Health"],
+    "HSED": ["Pharma & Health"]
+  }
+}

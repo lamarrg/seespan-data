@@ -1,0 +1,20 @@
+{
+  "generated_note": "Canonical policy-relevant sector vocabulary. Committees and tickers BOTH roll up into these buckets so trade<->committee alignment is meaningful. Broader than GICS on purpose (Defense is not a GICS sector).",
+  "sectors": [
+    "Defense & Aerospace",
+    "Oil & Gas / Energy",
+    "Utilities",
+    "Banking & Finance",
+    "Insurance",
+    "Real Estate & Construction",
+    "Pharma & Health",
+    "Big Tech / Software",
+    "Telecom & Media",
+    "Agriculture & Food",
+    "Transportation",
+    "Automotive",
+    "Retail & Consumer",
+    "Industrials & Manufacturing",
+    "Materials & Mining"
+  ]
+}

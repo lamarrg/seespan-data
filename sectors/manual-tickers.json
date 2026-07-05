@@ -1,0 +1,4 @@
+{
+  "note": "Gap-fill for tickers SEC EDGAR cannot classify (foreign issuers/ADRs, some OTC). Add entries ONLY for real operating companies the build reports as unresolved; leave ETFs/index funds/bond funds out (they are correctly unclassified). Each value's sector MUST exist in taxonomy.json.",
+  "tickers": {}
+}
