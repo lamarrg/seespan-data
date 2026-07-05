@@ -48,6 +48,34 @@ members already present, checkpoints, and waits out 429s). Writes
 node contributions/build-contributions.mjs [--limit N] [--senate] [--fresh]
 ```
 
+### Committees — `npm run build:committees`
+Builds `data/committees.json` (committee seats per member with policy sectors baked in) from
+the **unitedstates/congress-legislators** `committee-membership.yaml` and
+`committees-current.yaml` (public domain, free). Sector assignment uses the curated
+`sectors/committee-sectors.json` map (committee `thomas_id` → one or more policy-sector
+labels). No API key required.
+
+```
+node committees/build-committees.mjs
+```
+
+### Sectors (ticker classification) — `npm run build:sectors`
+Builds `data/ticker-sectors.json` mapping stock tickers to policy sectors, using
+**SEC EDGAR SIC codes** (free, official, no key) as the classification source. Pipeline:
+`sectors/sic-sectors.json` ordered SIC-range rules (first-match-wins) + per-ticker
+overrides in `sectors/manual-tickers.json` for foreign ADRs and domestic names whose SIC
+places them in the wrong policy bucket. ETFs and funds are left unclassified rather than
+guessed. The `sectors/` folder is committed and auditable.
+
+```
+node sectors/build-sectors.mjs
+```
+
+The policy sectors (~15 buckets: Energy, Finance, Pharma & Health, Defense & Aerospace,
+Agriculture, Technology, etc.) align with the congressional committee structure rather than
+investor-economic taxonomies like GICS — making them meaningful for the correlation view
+that joins committee seats to trades.
+
 ## crosswalk.json
 
 The `bioguide_id` spine both builders resolve filers against. It is generated
