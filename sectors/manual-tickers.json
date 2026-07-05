@@ -1,4 +1,22 @@
 {
   "note": "Gap-fill for tickers SEC EDGAR cannot classify (foreign issuers/ADRs, some OTC). Add entries ONLY for real operating companies the build reports as unresolved; leave ETFs/index funds/bond funds out (they are correctly unclassified). Each value's sector MUST exist in taxonomy.json.",
-  "tickers": {}
+  "tickers": {
+    "AJINF": { "sector": "Agriculture & Food", "name": "Ajinomoto Co., Inc." },
+    "BNPQF": { "sector": "Banking & Finance", "name": "BNP Paribas S.A." },
+    "EVVTY": { "sector": "Telecom & Media", "name": "Evolution AB" },
+    "MHVYF": { "sector": "Industrials & Manufacturing", "name": "Mitsubishi Heavy Industries, Ltd." },
+    "NSRGY": { "sector": "Agriculture & Food", "name": "Nestle S.A." },
+    "NTDOF": { "sector": "Telecom & Media", "name": "Nintendo Co., Ltd." },
+    "RNMBF": { "sector": "Automotive", "name": "Renault S.A." },
+    "RYCEY": { "sector": "Defense & Aerospace", "name": "Rolls-Royce Holdings plc" },
+    "SBGSF": { "sector": "Industrials & Manufacturing", "name": "Schneider Electric SE" },
+    "SFGYY": { "sector": "Defense & Aerospace", "name": "Safran S.A." },
+    "SNREY": { "sector": "Industrials & Manufacturing", "name": "Siemens Energy AG" },
+    "SFTBF": { "sector": "Telecom & Media", "name": "SoftBank Group Corp." },
+    "SOUHY": { "sector": "Agriculture & Food", "name": "Suntory Holdings Ltd." },
+    "TCTZF": { "sector": "Big Tech / Software", "name": "Tencent Holdings Limited" },
+    "THLEF": { "sector": "Defense & Aerospace", "name": "Thales S.A." },
+    "WTSHF": { "sector": "Industrials & Manufacturing", "name": "Wartsila Corporation" },
+    "XIACF": { "sector": "Big Tech / Software", "name": "Xiaomi Corporation" }
+  }
 }

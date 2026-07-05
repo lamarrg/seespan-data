@@ -1,0 +1,2532 @@
+{
+  "generated_at": "2026-07-05T22:04:36.613Z",
+  "source": "SEC EDGAR (company_tickers.json + data.sec.gov submissions SIC), rolled up to policy sectors via seespan-data/sectors/sic-sectors.json; manual gap-fill in manual-tickers.json.",
+  "ticker_count": 505,
+  "tickers": {
+    "AA": {
+      "sector": "Materials & Mining",
+      "sic": "3334",
+      "name": "Alcoa Corp"
+    },
+    "AAPL": {
+      "sector": "Big Tech / Software",
+      "sic": "3571",
+      "name": "Apple Inc."
+    },
+    "AB": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "ALLIANCEBERNSTEIN HOLDING L.P."
+    },
+    "ABBV": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "AbbVie Inc."
+    },
+    "ABCB": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "Ameris Bancorp"
+    },
+    "ABT": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "ABBOTT LABORATORIES"
+    },
+    "ACI": {
+      "sector": "Retail & Consumer",
+      "sic": "5411",
+      "name": "Albertsons Companies, Inc."
+    },
+    "ADBE": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "ADOBE INC."
+    },
+    "ADC": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "AGREE REALTY CORP"
+    },
+    "ADI": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "ANALOG DEVICES INC"
+    },
+    "ADM": {
+      "sector": "Agriculture & Food",
+      "sic": "2070",
+      "name": "Archer-Daniels-Midland Co"
+    },
+    "ADP": {
+      "sector": "Big Tech / Software",
+      "sic": "7374",
+      "name": "AUTOMATIC DATA PROCESSING INC"
+    },
+    "ADSK": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Autodesk, Inc."
+    },
+    "AEIS": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3679",
+      "name": "ADVANCED ENERGY INDUSTRIES INC"
+    },
+    "AEP": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "AMERICAN ELECTRIC POWER CO INC"
+    },
+    "AESI": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "Atlas Energy Solutions Inc."
+    },
+    "AFG": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "AMERICAN FINANCIAL GROUP INC"
+    },
+    "AGIO": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "AGIOS PHARMACEUTICALS, INC."
+    },
+    "AIG": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "AMERICAN INTERNATIONAL GROUP, INC."
+    },
+    "AIZ": {
+      "sector": "Insurance",
+      "sic": "6399",
+      "name": "ASSURANT, INC."
+    },
+    "AJG": {
+      "sector": "Insurance",
+      "sic": "6411",
+      "name": "Arthur J. Gallagher & Co."
+    },
+    "AJINF": {
+      "sector": "Agriculture & Food",
+      "name": "Ajinomoto Co., Inc.",
+      "sic": null
+    },
+    "ALB": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2821",
+      "name": "ALBEMARLE CORP"
+    },
+    "ALC": {
+      "sector": "Pharma & Health",
+      "sic": "3851",
+      "name": "ALCON INC"
+    },
+    "ALLY": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "Ally Financial Inc."
+    },
+    "AMAT": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "APPLIED MATERIALS INC /DE"
+    },
+    "AMD": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "ADVANCED MICRO DEVICES INC"
+    },
+    "AMGN": {
+      "sector": "Pharma & Health",
+      "sic": "2836",
+      "name": "AMGEN INC"
+    },
+    "AMP": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "AMERIPRISE FINANCIAL INC"
+    },
+    "AMT": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "AMERICAN TOWER CORP /MA/"
+    },
+    "AMZN": {
+      "sector": "Retail & Consumer",
+      "sic": "5961",
+      "name": "AMAZON COM INC"
+    },
+    "ANET": {
+      "sector": "Big Tech / Software",
+      "sic": "3576",
+      "name": "Arista Networks, Inc."
+    },
+    "APA": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "APA Corp"
+    },
+    "APD": {
+      "sector": "Materials & Mining",
+      "sic": "2810",
+      "name": "Air Products & Chemicals, Inc."
+    },
+    "APO": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "Apollo Global Management, Inc."
+    },
+    "APP": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "AppLovin Corp"
+    },
+    "APPF": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "APPFOLIO INC"
+    },
+    "ARE": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC."
+    },
+    "ARES": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "Ares Management Corp"
+    },
+    "ARLP": {
+      "sector": "Materials & Mining",
+      "sic": "1221",
+      "name": "ALLIANCE RESOURCE PARTNERS LP"
+    },
+    "ARMK": {
+      "sector": "Retail & Consumer",
+      "sic": "5812",
+      "name": "Aramark"
+    },
+    "ARQT": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "Arcutis Biotherapeutics, Inc."
+    },
+    "ASML": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3559",
+      "name": "ASML HOLDING NV"
+    },
+    "ATO": {
+      "sector": "Utilities",
+      "sic": "4924",
+      "name": "ATMOS ENERGY CORP"
+    },
+    "ATRC": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "AtriCure, Inc."
+    },
+    "AVAV": {
+      "sector": "Defense & Aerospace",
+      "sic": "3721",
+      "name": "AeroVironment Inc"
+    },
+    "AVGO": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "Broadcom Inc."
+    },
+    "AVNT": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2821",
+      "name": "AVIENT CORP"
+    },
+    "AWK": {
+      "sector": "Utilities",
+      "sic": "4941",
+      "name": "American Water Works Company, Inc."
+    },
+    "AXP": {
+      "sector": "Banking & Finance",
+      "sic": "6199",
+      "name": "AMERICAN EXPRESS CO"
+    },
+    "AZN": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "ASTRAZENECA PLC"
+    },
+    "AZO": {
+      "sector": "Retail & Consumer",
+      "sic": "5531",
+      "name": "AUTOZONE INC"
+    },
+    "AZTA": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3559",
+      "name": "Azenta, Inc."
+    },
+    "BA": {
+      "sector": "Defense & Aerospace",
+      "sic": "3721",
+      "name": "BOEING CO"
+    },
+    "BAC": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "BANK OF AMERICA CORP /DE/"
+    },
+    "BBAI": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "BigBear.ai Holdings, Inc."
+    },
+    "BBIO": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "BridgeBio Pharma, Inc."
+    },
+    "BDX": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "BECTON DICKINSON & CO"
+    },
+    "BE": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3620",
+      "name": "Bloom Energy Corp"
+    },
+    "BEP": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "Brookfield Renewable Partners L.P."
+    },
+    "BIIB": {
+      "sector": "Pharma & Health",
+      "sic": "2836",
+      "name": "BIOGEN INC."
+    },
+    "BJ": {
+      "sector": "Retail & Consumer",
+      "sic": "5331",
+      "name": "BJ's Wholesale Club Holdings, Inc."
+    },
+    "BKR": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3533",
+      "name": "Baker Hughes Co"
+    },
+    "BLK": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "BlackRock, Inc."
+    },
+    "BMY": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "BRISTOL MYERS SQUIBB CO"
+    },
+    "BNPQF": {
+      "sector": "Banking & Finance",
+      "name": "BNP Paribas S.A.",
+      "sic": null
+    },
+    "BOOT": {
+      "sector": "Retail & Consumer",
+      "sic": "5661",
+      "name": "Boot Barn Holdings, Inc."
+    },
+    "BP": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "2911",
+      "name": "BP PLC"
+    },
+    "BRO": {
+      "sector": "Insurance",
+      "sic": "6411",
+      "name": "BROWN & BROWN, INC."
+    },
+    "BSX": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "BOSTON SCIENTIFIC CORP"
+    },
+    "BTC": {
+      "sector": "Banking & Finance",
+      "sic": "6221",
+      "name": "Grayscale Bitcoin Mini Trust ETF"
+    },
+    "BWXT": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3510",
+      "name": "BWX Technologies, Inc."
+    },
+    "BX": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "Blackstone Inc."
+    },
+    "BXP": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "BXP, Inc."
+    },
+    "C": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "CITIGROUP INC"
+    },
+    "CAG": {
+      "sector": "Agriculture & Food",
+      "sic": "2000",
+      "name": "CONAGRA BRANDS INC."
+    },
+    "CARR": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3585",
+      "name": "CARRIER GLOBAL Corp"
+    },
+    "CASY": {
+      "sector": "Retail & Consumer",
+      "sic": "5500",
+      "name": "CASEYS GENERAL STORES INC"
+    },
+    "CAT": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3531",
+      "name": "CATERPILLAR INC"
+    },
+    "CATY": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "CATHAY GENERAL BANCORP"
+    },
+    "CB": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "Chubb Ltd"
+    },
+    "CBOE": {
+      "sector": "Banking & Finance",
+      "sic": "6200",
+      "name": "Cboe Global Markets, Inc."
+    },
+    "CBRL": {
+      "sector": "Retail & Consumer",
+      "sic": "5812",
+      "name": "CRACKER BARREL OLD COUNTRY STORE, INC"
+    },
+    "CCI": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "CROWN CASTLE INC."
+    },
+    "CCJ": {
+      "sector": "Materials & Mining",
+      "sic": "1090",
+      "name": "CAMECO CORP"
+    },
+    "CDRE": {
+      "sector": "Pharma & Health",
+      "sic": "3842",
+      "name": "Cadre Holdings, Inc."
+    },
+    "CDW": {
+      "sector": "Retail & Consumer",
+      "sic": "5961",
+      "name": "CDW Corp"
+    },
+    "CEG": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "Constellation Energy Corp"
+    },
+    "CF": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2870",
+      "name": "CF Industries Holdings, Inc."
+    },
+    "CHRD": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "Chord Energy Corp"
+    },
+    "CHTR": {
+      "sector": "Telecom & Media",
+      "sic": "4841",
+      "name": "CHARTER COMMUNICATIONS, INC. /MO/"
+    },
+    "CI": {
+      "sector": "Insurance",
+      "sic": "6324",
+      "name": "Cigna Group"
+    },
+    "CIEN": {
+      "sector": "Big Tech / Software",
+      "sic": "3661",
+      "name": "CIENA CORP"
+    },
+    "CLH": {
+      "sector": "Utilities",
+      "sic": "4955",
+      "name": "CLEAN HARBORS INC"
+    },
+    "CLX": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2842",
+      "name": "CLOROX CO /DE/"
+    },
+    "CMCSA": {
+      "sector": "Telecom & Media",
+      "sic": "4841",
+      "name": "COMCAST CORP"
+    },
+    "CME": {
+      "sector": "Banking & Finance",
+      "sic": "6200",
+      "name": "CME GROUP INC."
+    },
+    "CMG": {
+      "sector": "Retail & Consumer",
+      "sic": "5812",
+      "name": "CHIPOTLE MEXICAN GRILL INC"
+    },
+    "CMI": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3510",
+      "name": "CUMMINS INC"
+    },
+    "CMS": {
+      "sector": "Utilities",
+      "sic": "4931",
+      "name": "CMS ENERGY CORP"
+    },
+    "CNC": {
+      "sector": "Insurance",
+      "sic": "6324",
+      "name": "CENTENE CORP"
+    },
+    "COCO": {
+      "sector": "Agriculture & Food",
+      "sic": "2080",
+      "name": "Vita Coco Company, Inc."
+    },
+    "COF": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "CAPITAL ONE FINANCIAL CORP"
+    },
+    "COIN": {
+      "sector": "Banking & Finance",
+      "sic": "6199",
+      "name": "Coinbase Global, Inc."
+    },
+    "COLB": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "COLUMBIA BANKING SYSTEM, INC."
+    },
+    "COO": {
+      "sector": "Pharma & Health",
+      "sic": "3851",
+      "name": "COOPER COMPANIES, INC."
+    },
+    "COP": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "2911",
+      "name": "CONOCOPHILLIPS"
+    },
+    "COST": {
+      "sector": "Retail & Consumer",
+      "sic": "5331",
+      "name": "COSTCO WHOLESALE CORP /NEW"
+    },
+    "CP": {
+      "sector": "Transportation",
+      "sic": "4011",
+      "name": "CANADIAN PACIFIC KANSAS CITY LTD/CN"
+    },
+    "CPB": {
+      "sector": "Agriculture & Food",
+      "sic": "2000",
+      "name": "CAMPBELL'S Co"
+    },
+    "CPNG": {
+      "sector": "Retail & Consumer",
+      "sic": "5961",
+      "name": "Coupang, Inc."
+    },
+    "CRDO": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "Credo Technology Group Holding Ltd"
+    },
+    "CRM": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Salesforce, Inc."
+    },
+    "CRNX": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "Crinetics Pharmaceuticals, Inc."
+    },
+    "CRWD": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "CrowdStrike Holdings, Inc."
+    },
+    "CSCO": {
+      "sector": "Big Tech / Software",
+      "sic": "3576",
+      "name": "CISCO SYSTEMS, INC."
+    },
+    "CSW": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2891",
+      "name": "CSW INDUSTRIALS, INC."
+    },
+    "CTSH": {
+      "sector": "Big Tech / Software",
+      "sic": "7371",
+      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORP"
+    },
+    "CTVA": {
+      "sector": "Agriculture & Food",
+      "sic": "0100",
+      "name": "Corteva, Inc."
+    },
+    "CVLT": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "COMMVAULT SYSTEMS INC"
+    },
+    "CVNA": {
+      "sector": "Retail & Consumer",
+      "sic": "5500",
+      "name": "CARVANA CO."
+    },
+    "CVS": {
+      "sector": "Pharma & Health",
+      "sic": "5912",
+      "name": "CVS HEALTH Corp"
+    },
+    "CVX": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "2911",
+      "name": "CHEVRON CORP"
+    },
+    "DBRG": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "DigitalBridge Group, Inc."
+    },
+    "DBX": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "DROPBOX, INC."
+    },
+    "DCO": {
+      "sector": "Defense & Aerospace",
+      "sic": "3728",
+      "name": "DUCOMMUN INC /DE/"
+    },
+    "DD": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2821",
+      "name": "DuPont de Nemours, Inc."
+    },
+    "DDOG": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Datadog, Inc."
+    },
+    "DE": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3523",
+      "name": "DEERE & CO"
+    },
+    "DELL": {
+      "sector": "Big Tech / Software",
+      "sic": "3571",
+      "name": "Dell Technologies Inc."
+    },
+    "DG": {
+      "sector": "Retail & Consumer",
+      "sic": "5331",
+      "name": "DOLLAR GENERAL CORP"
+    },
+    "DGX": {
+      "sector": "Pharma & Health",
+      "sic": "8071",
+      "name": "QUEST DIAGNOSTICS INC"
+    },
+    "DHI": {
+      "sector": "Real Estate & Construction",
+      "sic": "1531",
+      "name": "HORTON D R INC /DE/"
+    },
+    "DLTR": {
+      "sector": "Retail & Consumer",
+      "sic": "5331",
+      "name": "DOLLAR TREE, INC."
+    },
+    "DMLP": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "DORCHESTER MINERALS, L.P."
+    },
+    "DNUT": {
+      "sector": "Retail & Consumer",
+      "sic": "5400",
+      "name": "Krispy Kreme, Inc."
+    },
+    "DOC": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "HEALTHPEAK PROPERTIES, INC."
+    },
+    "DOV": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3530",
+      "name": "DOVER Corp"
+    },
+    "DRI": {
+      "sector": "Retail & Consumer",
+      "sic": "5812",
+      "name": "DARDEN RESTAURANTS INC"
+    },
+    "DRS": {
+      "sector": "Defense & Aerospace",
+      "sic": "3812",
+      "name": "Leonardo DRS, Inc."
+    },
+    "DSGX": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "DESCARTES SYSTEMS GROUP INC"
+    },
+    "DT": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Dynatrace, Inc."
+    },
+    "DTE": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "DTE ENERGY CO"
+    },
+    "DUK": {
+      "sector": "Utilities",
+      "sic": "4931",
+      "name": "Duke Energy CORP"
+    },
+    "DVN": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "DEVON ENERGY CORP/DE"
+    },
+    "DXCM": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "DEXCOM INC"
+    },
+    "DY": {
+      "sector": "Real Estate & Construction",
+      "sic": "1623",
+      "name": "DYCOM INDUSTRIES INC"
+    },
+    "EA": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "ELECTRONIC ARTS INC."
+    },
+    "ECL": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2840",
+      "name": "ECOLAB INC."
+    },
+    "EFC": {
+      "sector": "Real Estate & Construction",
+      "sic": "6500",
+      "name": "Ellington Financial Inc."
+    },
+    "EG": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "EVEREST GROUP, LTD."
+    },
+    "EME": {
+      "sector": "Real Estate & Construction",
+      "sic": "1731",
+      "name": "EMCOR Group, Inc."
+    },
+    "ENBP": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "ENB Financial Corp"
+    },
+    "EOG": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "EOG RESOURCES INC"
+    },
+    "EPAC": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3590",
+      "name": "ENERPAC TOOL GROUP CORP"
+    },
+    "EPAM": {
+      "sector": "Big Tech / Software",
+      "sic": "7371",
+      "name": "EPAM Systems, Inc."
+    },
+    "EPD": {
+      "sector": "Utilities",
+      "sic": "4922",
+      "name": "ENTERPRISE PRODUCTS PARTNERS L.P."
+    },
+    "EQT": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "EQT Corp"
+    },
+    "ERIE": {
+      "sector": "Insurance",
+      "sic": "6411",
+      "name": "ERIE INDEMNITY CO"
+    },
+    "ESS": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "ESSEX PROPERTY TRUST, INC."
+    },
+    "ET": {
+      "sector": "Utilities",
+      "sic": "4922",
+      "name": "Energy Transfer LP"
+    },
+    "ETN": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3590",
+      "name": "Eaton Corp plc"
+    },
+    "ETOR": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "eToro Group Ltd."
+    },
+    "EVVTY": {
+      "sector": "Telecom & Media",
+      "name": "Evolution AB",
+      "sic": null
+    },
+    "EXE": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "EXPAND ENERGY Corp"
+    },
+    "EXR": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "Extra Space Storage Inc."
+    },
+    "F": {
+      "sector": "Automotive",
+      "sic": "3711",
+      "name": "FORD MOTOR CO"
+    },
+    "FANG": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "Diamondback Energy, Inc."
+    },
+    "FBK": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "FB Financial Corp"
+    },
+    "FCNCA": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "FIRST CITIZENS BANCSHARES INC /DE/"
+    },
+    "FCX": {
+      "sector": "Materials & Mining",
+      "sic": "1000",
+      "name": "FREEPORT-MCMORAN INC"
+    },
+    "FDS": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "FACTSET RESEARCH SYSTEMS INC"
+    },
+    "FDX": {
+      "sector": "Transportation",
+      "sic": "4513",
+      "name": "FEDEX CORP"
+    },
+    "FIG": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Figma, Inc."
+    },
+    "FIP": {
+      "sector": "Transportation",
+      "sic": "4011",
+      "name": "FTAI Infrastructure Inc."
+    },
+    "FITB": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "FIFTH THIRD BANCORP"
+    },
+    "FIX": {
+      "sector": "Real Estate & Construction",
+      "sic": "1731",
+      "name": "COMFORT SYSTEMS USA INC"
+    },
+    "FLEX": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3672",
+      "name": "FLEX LTD."
+    },
+    "FLR": {
+      "sector": "Real Estate & Construction",
+      "sic": "1600",
+      "name": "FLUOR CORP"
+    },
+    "FMAO": {
+      "sector": "Banking & Finance",
+      "sic": "6035",
+      "name": "FARMERS & MERCHANTS BANCORP INC"
+    },
+    "FN": {
+      "sector": "Big Tech / Software",
+      "sic": "3661",
+      "name": "Fabrinet"
+    },
+    "FNF": {
+      "sector": "Insurance",
+      "sic": "6361",
+      "name": "Fidelity National Financial, Inc."
+    },
+    "FNV": {
+      "sector": "Materials & Mining",
+      "sic": "1040",
+      "name": "FRANCO NEVADA Corp"
+    },
+    "FOX": {
+      "sector": "Telecom & Media",
+      "sic": "4833",
+      "name": "Fox Corp"
+    },
+    "FSLR": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "FIRST SOLAR, INC."
+    },
+    "FSS": {
+      "sector": "Automotive",
+      "sic": "3711",
+      "name": "FEDERAL SIGNAL CORP /DE/"
+    },
+    "FSV": {
+      "sector": "Real Estate & Construction",
+      "sic": "6500",
+      "name": "FirstService Corp"
+    },
+    "FTNT": {
+      "sector": "Big Tech / Software",
+      "sic": "3577",
+      "name": "Fortinet, Inc."
+    },
+    "FULT": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "FULTON FINANCIAL CORP"
+    },
+    "FWONK": {
+      "sector": "Telecom & Media",
+      "sic": "4833",
+      "name": "Liberty Media Corp"
+    },
+    "FWRG": {
+      "sector": "Retail & Consumer",
+      "sic": "5812",
+      "name": "First Watch Restaurant Group, Inc."
+    },
+    "GBCI": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "GLACIER BANCORP, INC."
+    },
+    "GDDY": {
+      "sector": "Big Tech / Software",
+      "sic": "7373",
+      "name": "GoDaddy Inc."
+    },
+    "GE": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3600",
+      "name": "GENERAL ELECTRIC CO"
+    },
+    "GEHC": {
+      "sector": "Pharma & Health",
+      "sic": "3844",
+      "name": "GE HealthCare Technologies Inc."
+    },
+    "GEN": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Gen Digital Inc."
+    },
+    "GEV": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3600",
+      "name": "GE Vernova Inc."
+    },
+    "GILD": {
+      "sector": "Pharma & Health",
+      "sic": "2836",
+      "name": "GILEAD SCIENCES, INC."
+    },
+    "GIS": {
+      "sector": "Agriculture & Food",
+      "sic": "2040",
+      "name": "GENERAL MILLS INC"
+    },
+    "GLOB": {
+      "sector": "Big Tech / Software",
+      "sic": "7374",
+      "name": "Globant S.A."
+    },
+    "GLW": {
+      "sector": "Materials & Mining",
+      "sic": "3357",
+      "name": "CORNING INC /NY"
+    },
+    "GM": {
+      "sector": "Automotive",
+      "sic": "3711",
+      "name": "General Motors Co"
+    },
+    "GMED": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "GLOBUS MEDICAL INC"
+    },
+    "GNPX": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "Genprex, Inc."
+    },
+    "GOOG": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "Alphabet Inc."
+    },
+    "GOOGL": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "Alphabet Inc."
+    },
+    "GPOR": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "GULFPORT ENERGY CORP"
+    },
+    "GS": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "GOLDMAN SACHS GROUP INC"
+    },
+    "GTES": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3560",
+      "name": "Gates Industrial Corp plc"
+    },
+    "HAL": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1389",
+      "name": "HALLIBURTON CO"
+    },
+    "HALO": {
+      "sector": "Pharma & Health",
+      "sic": "2836",
+      "name": "HALOZYME THERAPEUTICS, INC."
+    },
+    "HBANZ": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "HUNTINGTON BANCSHARES INC /MD/"
+    },
+    "HD": {
+      "sector": "Retail & Consumer",
+      "sic": "5211",
+      "name": "HOME DEPOT, INC."
+    },
+    "HDB": {
+      "sector": "Banking & Finance",
+      "sic": "6029",
+      "name": "HDFC BANK LTD"
+    },
+    "HLI": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "HOULIHAN LOKEY, INC."
+    },
+    "HMN": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "HORACE MANN EDUCATORS CORP /DE/"
+    },
+    "HOG": {
+      "sector": "Automotive",
+      "sic": "3751",
+      "name": "HARLEY-DAVIDSON, INC."
+    },
+    "HON": {
+      "sector": "Defense & Aerospace",
+      "sic": "3724",
+      "name": "HONEYWELL INTERNATIONAL INC"
+    },
+    "HOOD": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "Robinhood Markets, Inc."
+    },
+    "HPE": {
+      "sector": "Big Tech / Software",
+      "sic": "3570",
+      "name": "Hewlett Packard Enterprise Co"
+    },
+    "HST": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "HOST HOTELS & RESORTS, INC."
+    },
+    "HSY": {
+      "sector": "Agriculture & Food",
+      "sic": "2060",
+      "name": "HERSHEY CO"
+    },
+    "HUBB": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3670",
+      "name": "HUBBELL INC"
+    },
+    "HUM": {
+      "sector": "Insurance",
+      "sic": "6324",
+      "name": "HUMANA INC"
+    },
+    "HWM": {
+      "sector": "Materials & Mining",
+      "sic": "3350",
+      "name": "Howmet Aerospace Inc."
+    },
+    "HY": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3537",
+      "name": "HYSTER-YALE, INC."
+    },
+    "IAG": {
+      "sector": "Materials & Mining",
+      "sic": "1040",
+      "name": "IAMGOLD CORP"
+    },
+    "IBIT": {
+      "sector": "Banking & Finance",
+      "sic": "6221",
+      "name": "iShares Bitcoin Trust ETF"
+    },
+    "IBM": {
+      "sector": "Big Tech / Software",
+      "sic": "3570",
+      "name": "INTERNATIONAL BUSINESS MACHINES CORP"
+    },
+    "IBP": {
+      "sector": "Real Estate & Construction",
+      "sic": "1520",
+      "name": "Installed Building Products, Inc."
+    },
+    "ICE": {
+      "sector": "Banking & Finance",
+      "sic": "6200",
+      "name": "Intercontinental Exchange, Inc."
+    },
+    "ICON": {
+      "sector": "Transportation",
+      "sic": "4412",
+      "name": "Icon Energy Corp"
+    },
+    "IDA": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "IDACORP INC"
+    },
+    "IDXX": {
+      "sector": "Pharma & Health",
+      "sic": "2835",
+      "name": "IDEXX LABORATORIES INC /DE"
+    },
+    "IFNNY": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "INFINEON TECHNOLOGIES AG"
+    },
+    "ILMN": {
+      "sector": "Pharma & Health",
+      "sic": "3826",
+      "name": "ILLUMINA, INC."
+    },
+    "INDB": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "INDEPENDENT BANK CORP"
+    },
+    "INTA": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Intapp, Inc."
+    },
+    "INTC": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "INTEL CORP"
+    },
+    "INTU": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "INTUIT INC."
+    },
+    "INVH": {
+      "sector": "Real Estate & Construction",
+      "sic": "6510",
+      "name": "Invitation Homes Inc."
+    },
+    "IONQ": {
+      "sector": "Big Tech / Software",
+      "sic": "7373",
+      "name": "IonQ, Inc."
+    },
+    "IR": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3560",
+      "name": "Ingersoll Rand Inc."
+    },
+    "IREN": {
+      "sector": "Banking & Finance",
+      "sic": "6199",
+      "name": "IREN Ltd"
+    },
+    "IRT": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "INDEPENDENCE REALTY TRUST, INC."
+    },
+    "ISRG": {
+      "sector": "Pharma & Health",
+      "sic": "3842",
+      "name": "INTUITIVE SURGICAL INC"
+    },
+    "ITT": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3561",
+      "name": "ITT INC."
+    },
+    "ITW": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3560",
+      "name": "ILLINOIS TOOL WORKS INC"
+    },
+    "IVZ": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "Invesco Ltd."
+    },
+    "J": {
+      "sector": "Real Estate & Construction",
+      "sic": "1600",
+      "name": "JACOBS SOLUTIONS INC."
+    },
+    "JCI": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3585",
+      "name": "Johnson Controls International plc"
+    },
+    "JKHY": {
+      "sector": "Big Tech / Software",
+      "sic": "7373",
+      "name": "JACK HENRY & ASSOCIATES INC"
+    },
+    "JLL": {
+      "sector": "Real Estate & Construction",
+      "sic": "6531",
+      "name": "JONES LANG LASALLE INC"
+    },
+    "JNJ": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "JOHNSON & JOHNSON"
+    },
+    "JPM": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "JPMORGAN CHASE & CO"
+    },
+    "KD": {
+      "sector": "Big Tech / Software",
+      "sic": "7373",
+      "name": "Kyndryl Holdings, Inc."
+    },
+    "KEY": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "KEYCORP /NEW/"
+    },
+    "KHC": {
+      "sector": "Agriculture & Food",
+      "sic": "2030",
+      "name": "Kraft Heinz Co"
+    },
+    "KMI": {
+      "sector": "Utilities",
+      "sic": "4922",
+      "name": "KINDER MORGAN, INC."
+    },
+    "KO": {
+      "sector": "Agriculture & Food",
+      "sic": "2080",
+      "name": "COCA COLA CO"
+    },
+    "KR": {
+      "sector": "Retail & Consumer",
+      "sic": "5411",
+      "name": "KROGER CO"
+    },
+    "KRP": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "Kimbell Royalty Partners, LP"
+    },
+    "KVUE": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2844",
+      "name": "Kenvue Inc."
+    },
+    "LBRDK": {
+      "sector": "Telecom & Media",
+      "sic": "4841",
+      "name": "Liberty Broadband Corp"
+    },
+    "LEN": {
+      "sector": "Real Estate & Construction",
+      "sic": "1520",
+      "name": "LENNAR CORP /NEW/"
+    },
+    "LGIH": {
+      "sector": "Real Estate & Construction",
+      "sic": "1531",
+      "name": "LGI Homes, Inc."
+    },
+    "LGN": {
+      "sector": "Real Estate & Construction",
+      "sic": "1700",
+      "name": "Legence Corp."
+    },
+    "LGND": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "LIGAND PHARMACEUTICALS INC"
+    },
+    "LH": {
+      "sector": "Pharma & Health",
+      "sic": "8071",
+      "name": "LABCORP HOLDINGS INC."
+    },
+    "LHX": {
+      "sector": "Defense & Aerospace",
+      "sic": "3812",
+      "name": "L3HARRIS TECHNOLOGIES, INC. /DE/"
+    },
+    "LIN": {
+      "sector": "Materials & Mining",
+      "sic": "2810",
+      "name": "LINDE PLC"
+    },
+    "LITE": {
+      "sector": "Big Tech / Software",
+      "sic": "3669",
+      "name": "Lumentum Holdings Inc."
+    },
+    "LLY": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "ELI LILLY & Co"
+    },
+    "LMT": {
+      "sector": "Defense & Aerospace",
+      "sic": "3760",
+      "name": "LOCKHEED MARTIN CORP"
+    },
+    "LNG": {
+      "sector": "Utilities",
+      "sic": "4924",
+      "name": "Cheniere Energy, Inc."
+    },
+    "LOW": {
+      "sector": "Retail & Consumer",
+      "sic": "5211",
+      "name": "LOWES COMPANIES INC"
+    },
+    "LPLA": {
+      "sector": "Banking & Finance",
+      "sic": "6200",
+      "name": "LPL Financial Holdings Inc."
+    },
+    "LRCX": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3559",
+      "name": "LAM RESEARCH CORP"
+    },
+    "LUV": {
+      "sector": "Transportation",
+      "sic": "4512",
+      "name": "SOUTHWEST AIRLINES CO"
+    },
+    "LYB": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2860",
+      "name": "LyondellBasell Industries N.V."
+    },
+    "MBFJF": {
+      "sector": "Banking & Finance",
+      "sic": "6029",
+      "name": "MITSUBISHI UFJ FINANCIAL GROUP INC"
+    },
+    "MCD": {
+      "sector": "Retail & Consumer",
+      "sic": "5812",
+      "name": "MCDONALDS CORP"
+    },
+    "MDB": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "MongoDB, Inc."
+    },
+    "MDLZ": {
+      "sector": "Agriculture & Food",
+      "sic": "2000",
+      "name": "Mondelez International, Inc."
+    },
+    "MDT": {
+      "sector": "Pharma & Health",
+      "sic": "3845",
+      "name": "Medtronic plc"
+    },
+    "META": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "Meta Platforms, Inc."
+    },
+    "MGA": {
+      "sector": "Automotive",
+      "sic": "3714",
+      "name": "MAGNA INTERNATIONAL INC"
+    },
+    "MGY": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "Magnolia Oil & Gas Corp"
+    },
+    "MHVYF": {
+      "sector": "Industrials & Manufacturing",
+      "name": "Mitsubishi Heavy Industries, Ltd.",
+      "sic": null
+    },
+    "MIAX": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "MIAMI INTERNATIONAL HOLDINGS, INC."
+    },
+    "MICC": {
+      "sector": "Agriculture & Food",
+      "sic": "2024",
+      "name": "Magnum Ice Cream Co N.V."
+    },
+    "MIDD": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3580",
+      "name": "MIDDLEBY Corp"
+    },
+    "MKC": {
+      "sector": "Agriculture & Food",
+      "sic": "2090",
+      "name": "MCCORMICK & CO INC"
+    },
+    "MKL": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "MARKEL GROUP INC."
+    },
+    "MKTX": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "MARKETAXESS HOLDINGS INC"
+    },
+    "MLM": {
+      "sector": "Materials & Mining",
+      "sic": "1400",
+      "name": "MARTIN MARIETTA MATERIALS INC"
+    },
+    "MMM": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "3M CO"
+    },
+    "MNST": {
+      "sector": "Agriculture & Food",
+      "sic": "2086",
+      "name": "Monster Beverage Corp"
+    },
+    "MORN": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "Morningstar, Inc."
+    },
+    "MOS": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2870",
+      "name": "MOSAIC CO"
+    },
+    "MPC": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "2911",
+      "name": "Marathon Petroleum Corp"
+    },
+    "MRK": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "Merck & Co., Inc."
+    },
+    "MRVL": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "Marvell Technology, Inc."
+    },
+    "MS": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "MORGAN STANLEY"
+    },
+    "MSFT": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "MICROSOFT CORP"
+    },
+    "MSI": {
+      "sector": "Big Tech / Software",
+      "sic": "3663",
+      "name": "Motorola Solutions, Inc."
+    },
+    "MTD": {
+      "sector": "Pharma & Health",
+      "sic": "3826",
+      "name": "METTLER TOLEDO INTERNATIONAL INC/"
+    },
+    "MTDR": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "Matador Resources Co"
+    },
+    "MTSI": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "MACOM Technology Solutions Holdings, Inc."
+    },
+    "MTX": {
+      "sector": "Materials & Mining",
+      "sic": "2810",
+      "name": "MINERALS TECHNOLOGIES INC"
+    },
+    "MU": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "MICRON TECHNOLOGY INC"
+    },
+    "NDAQ": {
+      "sector": "Banking & Finance",
+      "sic": "6200",
+      "name": "NASDAQ, INC."
+    },
+    "NEE": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "NEXTERA ENERGY INC"
+    },
+    "NET": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Cloudflare, Inc."
+    },
+    "NFLX": {
+      "sector": "Telecom & Media",
+      "sic": "7841",
+      "name": "NETFLIX INC"
+    },
+    "NHI": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "NATIONAL HEALTH INVESTORS INC"
+    },
+    "NOC": {
+      "sector": "Defense & Aerospace",
+      "sic": "3812",
+      "name": "NORTHROP GRUMMAN CORP /DE/"
+    },
+    "NOVT": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3690",
+      "name": "NOVANTA INC"
+    },
+    "NOW": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "ServiceNow, Inc."
+    },
+    "NSC": {
+      "sector": "Transportation",
+      "sic": "4011",
+      "name": "NORFOLK SOUTHERN CORP"
+    },
+    "NSRGY": {
+      "sector": "Agriculture & Food",
+      "name": "Nestle S.A.",
+      "sic": null
+    },
+    "NTAP": {
+      "sector": "Big Tech / Software",
+      "sic": "3572",
+      "name": "NetApp, Inc."
+    },
+    "NTDOF": {
+      "sector": "Telecom & Media",
+      "name": "Nintendo Co., Ltd.",
+      "sic": null
+    },
+    "NTES": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "NetEase, Inc."
+    },
+    "NUE": {
+      "sector": "Materials & Mining",
+      "sic": "3312",
+      "name": "NUCOR CORP"
+    },
+    "NVDA": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "NVIDIA CORP"
+    },
+    "NVR": {
+      "sector": "Real Estate & Construction",
+      "sic": "1531",
+      "name": "NVR INC"
+    },
+    "NVT": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3550",
+      "name": "nVent Electric plc"
+    },
+    "NWE": {
+      "sector": "Utilities",
+      "sic": "4931",
+      "name": "NorthWestern Energy Group, Inc."
+    },
+    "NWS": {
+      "sector": "Telecom & Media",
+      "sic": "2711",
+      "name": "NEWS CORP"
+    },
+    "NXPI": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "NXP Semiconductors N.V."
+    },
+    "O": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "REALTY INCOME CORP"
+    },
+    "OKE": {
+      "sector": "Utilities",
+      "sic": "4923",
+      "name": "ONEOK INC /NEW/"
+    },
+    "OPEN": {
+      "sector": "Real Estate & Construction",
+      "sic": "6531",
+      "name": "Opendoor Technologies Inc."
+    },
+    "ORCL": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "ORACLE CORP"
+    },
+    "ORLY": {
+      "sector": "Retail & Consumer",
+      "sic": "5531",
+      "name": "O REILLY AUTOMOTIVE INC"
+    },
+    "OXY": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "OCCIDENTAL PETROLEUM CORP /DE/"
+    },
+    "PAAS": {
+      "sector": "Materials & Mining",
+      "sic": "1040",
+      "name": "PAN AMERICAN SILVER CORP"
+    },
+    "PALL": {
+      "sector": "Banking & Finance",
+      "sic": "6221",
+      "name": "abrdn Palladium ETF Trust"
+    },
+    "PANW": {
+      "sector": "Big Tech / Software",
+      "sic": "3577",
+      "name": "Palo Alto Networks Inc"
+    },
+    "PAR": {
+      "sector": "Big Tech / Software",
+      "sic": "3578",
+      "name": "PAR TECHNOLOGY CORP"
+    },
+    "PATK": {
+      "sector": "Automotive",
+      "sic": "3714",
+      "name": "PATRICK INDUSTRIES INC"
+    },
+    "PAYC": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Paycom Software, Inc."
+    },
+    "PCVX": {
+      "sector": "Pharma & Health",
+      "sic": "2836",
+      "name": "Vaxcyte, Inc."
+    },
+    "PEG": {
+      "sector": "Utilities",
+      "sic": "4931",
+      "name": "PUBLIC SERVICE ENTERPRISE GROUP INC"
+    },
+    "PEP": {
+      "sector": "Agriculture & Food",
+      "sic": "2080",
+      "name": "PEPSICO INC"
+    },
+    "PFE": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "PFIZER INC"
+    },
+    "PG": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2840",
+      "name": "PROCTER & GAMBLE Co"
+    },
+    "PGR": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "PROGRESSIVE CORP/OH/"
+    },
+    "PH": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3490",
+      "name": "Parker-Hannifin Corp"
+    },
+    "PINS": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "PINTEREST, INC."
+    },
+    "PLD": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "Prologis, Inc."
+    },
+    "PLTR": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Palantir Technologies Inc."
+    },
+    "PM": {
+      "sector": "Agriculture & Food",
+      "sic": "2111",
+      "name": "Philip Morris International Inc."
+    },
+    "PNC": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "PNC FINANCIAL SERVICES GROUP, INC."
+    },
+    "PODD": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "INSULET CORP"
+    },
+    "PPG": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2851",
+      "name": "PPG INDUSTRIES INC"
+    },
+    "PPLT": {
+      "sector": "Banking & Finance",
+      "sic": "6221",
+      "name": "abrdn Platinum ETF Trust"
+    },
+    "PRGS": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "PROGRESS SOFTWARE CORP /MA"
+    },
+    "PRIM": {
+      "sector": "Real Estate & Construction",
+      "sic": "1623",
+      "name": "Primoris Services Corp"
+    },
+    "PRU": {
+      "sector": "Insurance",
+      "sic": "6311",
+      "name": "PRUDENTIAL FINANCIAL INC"
+    },
+    "PSA": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "Public Storage"
+    },
+    "PSKY": {
+      "sector": "Telecom & Media",
+      "sic": "4833",
+      "name": "Paramount Skydance Corp"
+    },
+    "PTC": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "PTC INC."
+    },
+    "PWP": {
+      "sector": "Banking & Finance",
+      "sic": "6199",
+      "name": "Perella Weinberg Partners"
+    },
+    "PWR": {
+      "sector": "Real Estate & Construction",
+      "sic": "1731",
+      "name": "QUANTA SERVICES, INC."
+    },
+    "QCOM": {
+      "sector": "Big Tech / Software",
+      "sic": "3663",
+      "name": "QUALCOMM INC/DE"
+    },
+    "RACE": {
+      "sector": "Automotive",
+      "sic": "3711",
+      "name": "Ferrari N.V."
+    },
+    "RARE": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "Ultragenyx Pharmaceutical Inc."
+    },
+    "RBC": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3562",
+      "name": "RBC Bearings INC"
+    },
+    "RBLX": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "Roblox Corp"
+    },
+    "RCL": {
+      "sector": "Transportation",
+      "sic": "4400",
+      "name": "ROYAL CARIBBEAN CRUISES LTD"
+    },
+    "REG": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "REGENCY CENTERS CORP"
+    },
+    "REGN": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "REGENERON PHARMACEUTICALS, INC."
+    },
+    "REXR": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "Rexford Industrial Realty, Inc."
+    },
+    "RH": {
+      "sector": "Retail & Consumer",
+      "sic": "5712",
+      "name": "RH"
+    },
+    "RHP": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "Ryman Hospitality Properties, Inc."
+    },
+    "RNMBF": {
+      "sector": "Automotive",
+      "name": "Renault S.A.",
+      "sic": null
+    },
+    "RPM": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "2851",
+      "name": "RPM INTERNATIONAL INC/DE/"
+    },
+    "RRC": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "RANGE RESOURCES CORP"
+    },
+    "RSG": {
+      "sector": "Utilities",
+      "sic": "4953",
+      "name": "REPUBLIC SERVICES, INC."
+    },
+    "RTX": {
+      "sector": "Defense & Aerospace",
+      "sic": "3724",
+      "name": "RTX Corp"
+    },
+    "RVTY": {
+      "sector": "Pharma & Health",
+      "sic": "3826",
+      "name": "REVVITY, INC."
+    },
+    "RYCEY": {
+      "sector": "Defense & Aerospace",
+      "name": "Rolls-Royce Holdings plc",
+      "sic": null
+    },
+    "SAIA": {
+      "sector": "Transportation",
+      "sic": "4213",
+      "name": "SAIA INC"
+    },
+    "SAN": {
+      "sector": "Banking & Finance",
+      "sic": "6029",
+      "name": "Banco Santander, S.A."
+    },
+    "SARO": {
+      "sector": "Defense & Aerospace",
+      "sic": "3724",
+      "name": "StandardAero, Inc."
+    },
+    "SBAC": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "SBA COMMUNICATIONS CORP"
+    },
+    "SBGSF": {
+      "sector": "Industrials & Manufacturing",
+      "name": "Schneider Electric SE",
+      "sic": null
+    },
+    "SBUX": {
+      "sector": "Retail & Consumer",
+      "sic": "5810",
+      "name": "STARBUCKS CORP"
+    },
+    "SCHW": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "SCHWAB CHARLES CORP"
+    },
+    "SEI": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3533",
+      "name": "Solaris Energy Infrastructure, Inc."
+    },
+    "SF": {
+      "sector": "Banking & Finance",
+      "sic": "6211",
+      "name": "STIFEL FINANCIAL CORP"
+    },
+    "SFGYY": {
+      "sector": "Defense & Aerospace",
+      "name": "Safran S.A.",
+      "sic": null
+    },
+    "SFL": {
+      "sector": "Transportation",
+      "sic": "4412",
+      "name": "SFL Corp Ltd."
+    },
+    "SFTBF": {
+      "sector": "Telecom & Media",
+      "name": "SoftBank Group Corp.",
+      "sic": null
+    },
+    "SHAK": {
+      "sector": "Retail & Consumer",
+      "sic": "5810",
+      "name": "Shake Shack Inc."
+    },
+    "SHOP": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "SHOPIFY INC."
+    },
+    "SHW": {
+      "sector": "Retail & Consumer",
+      "sic": "5200",
+      "name": "SHERWIN WILLIAMS CO"
+    },
+    "SIRI": {
+      "sector": "Telecom & Media",
+      "sic": "4832",
+      "name": "SIRIUS XM HOLDINGS INC."
+    },
+    "SKWD": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "Skyward Specialty Insurance Group, Inc."
+    },
+    "SLB": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1389",
+      "name": "SLB LIMITED/NV"
+    },
+    "SLGN": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3411",
+      "name": "SILGAN HOLDINGS INC"
+    },
+    "SLV": {
+      "sector": "Banking & Finance",
+      "sic": "6221",
+      "name": "iShares Silver Trust"
+    },
+    "SMA": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "SmartStop Self Storage REIT, Inc."
+    },
+    "SMCI": {
+      "sector": "Big Tech / Software",
+      "sic": "3571",
+      "name": "Super Micro Computer, Inc."
+    },
+    "SMPL": {
+      "sector": "Agriculture & Food",
+      "sic": "2000",
+      "name": "Simply Good Foods Co"
+    },
+    "SMTC": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "SEMTECH CORP"
+    },
+    "SNDA": {
+      "sector": "Pharma & Health",
+      "sic": "8050",
+      "name": "SONIDA SENIOR LIVING, INC."
+    },
+    "SNDK": {
+      "sector": "Big Tech / Software",
+      "sic": "3572",
+      "name": "Sandisk Corp"
+    },
+    "SNDR": {
+      "sector": "Transportation",
+      "sic": "4213",
+      "name": "Schneider National, Inc."
+    },
+    "SNEJF": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3651",
+      "name": "Sony Group Corp"
+    },
+    "SNPS": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "SYNOPSYS INC"
+    },
+    "SNREY": {
+      "sector": "Industrials & Manufacturing",
+      "name": "Siemens Energy AG",
+      "sic": null
+    },
+    "SO": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "SOUTHERN CO"
+    },
+    "SOLV": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "Solventum Corp"
+    },
+    "SONY": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3651",
+      "name": "Sony Group Corp"
+    },
+    "SOUHY": {
+      "sector": "Agriculture & Food",
+      "name": "Suntory Holdings Ltd.",
+      "sic": null
+    },
+    "SPG": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "SIMON PROPERTY GROUP INC."
+    },
+    "SPOT": {
+      "sector": "Telecom & Media",
+      "sic": "4832",
+      "name": "Spotify Technology S.A."
+    },
+    "SSNC": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "SS&C Technologies Holdings Inc"
+    },
+    "STE": {
+      "sector": "Pharma & Health",
+      "sic": "3842",
+      "name": "STERIS plc"
+    },
+    "STLD": {
+      "sector": "Materials & Mining",
+      "sic": "3312",
+      "name": "STEEL DYNAMICS INC"
+    },
+    "STRL": {
+      "sector": "Real Estate & Construction",
+      "sic": "1600",
+      "name": "STERLING INFRASTRUCTURE, INC."
+    },
+    "STT": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "STATE STREET CORP"
+    },
+    "STX": {
+      "sector": "Big Tech / Software",
+      "sic": "3572",
+      "name": "Seagate Technology Holdings plc"
+    },
+    "STZ": {
+      "sector": "Agriculture & Food",
+      "sic": "2080",
+      "name": "CONSTELLATION BRANDS, INC."
+    },
+    "SUPN": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "SUPERNUS PHARMACEUTICALS, INC."
+    },
+    "SWK": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3420",
+      "name": "STANLEY BLACK & DECKER, INC."
+    },
+    "SWKS": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "SKYWORKS SOLUTIONS, INC."
+    },
+    "SYF": {
+      "sector": "Banking & Finance",
+      "sic": "6199",
+      "name": "Synchrony Financial"
+    },
+    "SYK": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "STRYKER CORP"
+    },
+    "T": {
+      "sector": "Telecom & Media",
+      "sic": "4813",
+      "name": "AT&T INC."
+    },
+    "TAP": {
+      "sector": "Agriculture & Food",
+      "sic": "2082",
+      "name": "MOLSON COORS BEVERAGE CO"
+    },
+    "TCBI": {
+      "sector": "Banking & Finance",
+      "sic": "6022",
+      "name": "TEXAS CAPITAL BANCSHARES INC/TX"
+    },
+    "TCNNF": {
+      "sector": "Pharma & Health",
+      "sic": "2833",
+      "name": "Trulieve Cannabis Corp."
+    },
+    "TCTZF": {
+      "sector": "Big Tech / Software",
+      "name": "Tencent Holdings Limited",
+      "sic": null
+    },
+    "TDG": {
+      "sector": "Defense & Aerospace",
+      "sic": "3728",
+      "name": "TransDigm Group INC"
+    },
+    "TDY": {
+      "sector": "Defense & Aerospace",
+      "sic": "3812",
+      "name": "TELEDYNE TECHNOLOGIES INC"
+    },
+    "TECH": {
+      "sector": "Pharma & Health",
+      "sic": "2836",
+      "name": "BIO-TECHNE Corp"
+    },
+    "TEM": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "Tempus AI, Inc."
+    },
+    "TFC": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "TRUIST FINANCIAL CORP"
+    },
+    "THC": {
+      "sector": "Pharma & Health",
+      "sic": "8062",
+      "name": "TENET HEALTHCARE CORP"
+    },
+    "THLEF": {
+      "sector": "Defense & Aerospace",
+      "name": "Thales S.A.",
+      "sic": null
+    },
+    "TJX": {
+      "sector": "Retail & Consumer",
+      "sic": "5651",
+      "name": "TJX COMPANIES INC /DE/"
+    },
+    "TMUS": {
+      "sector": "Telecom & Media",
+      "sic": "4812",
+      "name": "T-Mobile US, Inc."
+    },
+    "TNDM": {
+      "sector": "Pharma & Health",
+      "sic": "3841",
+      "name": "TANDEM DIABETES CARE INC"
+    },
+    "TRGP": {
+      "sector": "Utilities",
+      "sic": "4922",
+      "name": "Targa Resources Corp."
+    },
+    "TROW": {
+      "sector": "Banking & Finance",
+      "sic": "6282",
+      "name": "PRICE T ROWE GROUP INC"
+    },
+    "TRV": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "TRAVELERS COMPANIES, INC."
+    },
+    "TSCO": {
+      "sector": "Retail & Consumer",
+      "sic": "5200",
+      "name": "TRACTOR SUPPLY CO /DE/"
+    },
+    "TSLA": {
+      "sector": "Automotive",
+      "sic": "3711",
+      "name": "Tesla, Inc."
+    },
+    "TSM": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"
+    },
+    "TTD": {
+      "sector": "Big Tech / Software",
+      "sic": "7370",
+      "name": "Trade Desk, Inc."
+    },
+    "TTWO": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "TAKE TWO INTERACTIVE SOFTWARE INC"
+    },
+    "TW": {
+      "sector": "Banking & Finance",
+      "sic": "6200",
+      "name": "Tradeweb Markets Inc."
+    },
+    "TWLO": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "TWILIO INC"
+    },
+    "TXN": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "TEXAS INSTRUMENTS INC"
+    },
+    "TXRH": {
+      "sector": "Retail & Consumer",
+      "sic": "5812",
+      "name": "Texas Roadhouse, Inc."
+    },
+    "TXT": {
+      "sector": "Defense & Aerospace",
+      "sic": "3720",
+      "name": "TEXTRON INC"
+    },
+    "TYL": {
+      "sector": "Big Tech / Software",
+      "sic": "7372",
+      "name": "TYLER TECHNOLOGIES INC"
+    },
+    "UAL": {
+      "sector": "Transportation",
+      "sic": "4512",
+      "name": "United Airlines Holdings, Inc."
+    },
+    "UHS": {
+      "sector": "Pharma & Health",
+      "sic": "8062",
+      "name": "UNIVERSAL HEALTH SERVICES INC"
+    },
+    "ULTA": {
+      "sector": "Retail & Consumer",
+      "sic": "5990",
+      "name": "Ulta Beauty, Inc."
+    },
+    "UNH": {
+      "sector": "Insurance",
+      "sic": "6324",
+      "name": "UNITEDHEALTH GROUP INC"
+    },
+    "UNP": {
+      "sector": "Transportation",
+      "sic": "4011",
+      "name": "UNION PACIFIC CORP"
+    },
+    "UPS": {
+      "sector": "Transportation",
+      "sic": "4210",
+      "name": "UNITED PARCEL SERVICE INC"
+    },
+    "UTZ": {
+      "sector": "Agriculture & Food",
+      "sic": "2090",
+      "name": "Utz Brands, Inc."
+    },
+    "VCYT": {
+      "sector": "Pharma & Health",
+      "sic": "8071",
+      "name": "VERACYTE, INC."
+    },
+    "VG": {
+      "sector": "Utilities",
+      "sic": "4924",
+      "name": "Venture Global, Inc."
+    },
+    "VIAV": {
+      "sector": "Big Tech / Software",
+      "sic": "3674",
+      "name": "VIAVI SOLUTIONS INC."
+    },
+    "VICI": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "VICI PROPERTIES INC."
+    },
+    "VIK": {
+      "sector": "Transportation",
+      "sic": "4400",
+      "name": "Viking Holdings Ltd"
+    },
+    "VLO": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "2911",
+      "name": "VALERO ENERGY CORP/TX"
+    },
+    "VLY": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "VALLEY NATIONAL BANCORP"
+    },
+    "VNOM": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "1311",
+      "name": "Viper Energy, Inc."
+    },
+    "VOYG": {
+      "sector": "Defense & Aerospace",
+      "sic": "3760",
+      "name": "Voyager Technologies, Inc./TX"
+    },
+    "VRSK": {
+      "sector": "Big Tech / Software",
+      "sic": "7374",
+      "name": "Verisk Analytics, Inc."
+    },
+    "VRSN": {
+      "sector": "Big Tech / Software",
+      "sic": "7371",
+      "name": "VERISIGN INC/CA"
+    },
+    "VRT": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3679",
+      "name": "Vertiv Holdings Co"
+    },
+    "VRTX": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "VERTEX PHARMACEUTICALS INC / MA"
+    },
+    "VSAT": {
+      "sector": "Telecom & Media",
+      "sic": "4899",
+      "name": "VIASAT INC"
+    },
+    "VSNT": {
+      "sector": "Telecom & Media",
+      "sic": "4833",
+      "name": "Versant Media Group, Inc."
+    },
+    "VST": {
+      "sector": "Utilities",
+      "sic": "4911",
+      "name": "Vistra Corp."
+    },
+    "VTR": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "Ventas, Inc."
+    },
+    "VZ": {
+      "sector": "Telecom & Media",
+      "sic": "4813",
+      "name": "VERIZON COMMUNICATIONS INC"
+    },
+    "W": {
+      "sector": "Retail & Consumer",
+      "sic": "5961",
+      "name": "Wayfair Inc."
+    },
+    "WAT": {
+      "sector": "Pharma & Health",
+      "sic": "3826",
+      "name": "WATERS CORP /DE/"
+    },
+    "WBD": {
+      "sector": "Telecom & Media",
+      "sic": "4841",
+      "name": "Warner Bros. Discovery, Inc."
+    },
+    "WDAY": {
+      "sector": "Big Tech / Software",
+      "sic": "7374",
+      "name": "Workday, Inc."
+    },
+    "WELL": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "WELLTOWER INC."
+    },
+    "WFC": {
+      "sector": "Banking & Finance",
+      "sic": "6021",
+      "name": "WELLS FARGO & COMPANY/MN"
+    },
+    "WHR": {
+      "sector": "Industrials & Manufacturing",
+      "sic": "3630",
+      "name": "WHIRLPOOL CORP /DE/"
+    },
+    "WM": {
+      "sector": "Utilities",
+      "sic": "4953",
+      "name": "WASTE MANAGEMENT INC"
+    },
+    "WMB": {
+      "sector": "Utilities",
+      "sic": "4922",
+      "name": "WILLIAMS COMPANIES, INC."
+    },
+    "WMT": {
+      "sector": "Retail & Consumer",
+      "sic": "5331",
+      "name": "Walmart Inc."
+    },
+    "WPC": {
+      "sector": "Banking & Finance",
+      "sic": "6798",
+      "name": "W. P. Carey Inc."
+    },
+    "WPM": {
+      "sector": "Materials & Mining",
+      "sic": "1040",
+      "name": "Wheaton Precious Metals Corp."
+    },
+    "WRB": {
+      "sector": "Insurance",
+      "sic": "6331",
+      "name": "BERKLEY W R CORP"
+    },
+    "WSM": {
+      "sector": "Retail & Consumer",
+      "sic": "5700",
+      "name": "WILLIAMS SONOMA INC"
+    },
+    "WTSHF": {
+      "sector": "Industrials & Manufacturing",
+      "name": "Wartsila Corporation",
+      "sic": null
+    },
+    "XEL": {
+      "sector": "Utilities",
+      "sic": "4931",
+      "name": "XCEL ENERGY INC"
+    },
+    "XIACF": {
+      "sector": "Big Tech / Software",
+      "name": "Xiaomi Corporation",
+      "sic": null
+    },
+    "XOM": {
+      "sector": "Oil & Gas / Energy",
+      "sic": "2911",
+      "name": "EXXON MOBIL CORP"
+    },
+    "ZTS": {
+      "sector": "Pharma & Health",
+      "sic": "2834",
+      "name": "Zoetis Inc."
+    }
+  }
+}
