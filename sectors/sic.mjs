@@ -9,17 +9,19 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 
 export async function loadSectorFiles(dir = HERE) {
   const read = async (f) => JSON.parse(await readFile(join(dir, f), "utf8"));
-  const [tax, comm, sic, man] = await Promise.all([
+  const [tax, comm, sic, man, emp] = await Promise.all([
     read("taxonomy.json"),
     read("committee-sectors.json"),
     read("sic-sectors.json"),
     read("manual-tickers.json"),
+    read("manual-employers.json"),
   ]);
   return {
     taxonomy: tax.sectors,
     committeeSectors: comm.committees,
     sicRules: sic.rules,
     manualTickers: man.tickers,
+    manualEmployers: emp.employers,
   };
 }
 

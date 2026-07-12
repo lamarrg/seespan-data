@@ -1,9 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { loadSectorFiles, sicToSector } from "./sic.mjs";
+import { normalizeEmployer } from "./employers.mjs";
 
 test("every sector used in maps exists in the taxonomy", async () => {
-  const { taxonomy, committeeSectors, sicRules, manualTickers } = await loadSectorFiles();
+  const { taxonomy, committeeSectors, sicRules, manualTickers, manualEmployers } = await loadSectorFiles();
   const known = new Set(taxonomy);
   for (const [code, sectors] of Object.entries(committeeSectors))
     for (const s of sectors)
@@ -12,6 +13,16 @@ test("every sector used in maps exists in the taxonomy", async () => {
     assert.ok(known.has(r.sector), `sic rule ${r.range} -> unknown sector "${r.sector}"`);
   for (const [t, v] of Object.entries(manualTickers))
     assert.ok(known.has(v.sector), `manual ticker ${t} -> unknown sector "${v.sector}"`);
+  for (const [e, v] of Object.entries(manualEmployers)) {
+    assert.ok(known.has(v.sector), `manual employer ${e} -> unknown sector "${v.sector}"`);
+    assert.ok(v.note && typeof v.note === "string", `manual employer ${e} missing note`);
+  }
+});
+
+test("manual-employer keys are self-canonical (already normalized)", async () => {
+  const { manualEmployers } = await loadSectorFiles();
+  for (const e of Object.keys(manualEmployers))
+    assert.equal(e, normalizeEmployer(e), `key not normalized: "${e}"`);
 });
 
 test("sicToSector maps verified anchors correctly", async () => {
