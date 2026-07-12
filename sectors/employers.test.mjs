@@ -11,6 +11,7 @@ test("normalizeEmployer canonicalizes case, punctuation, and corporate suffixes"
   assert.equal(normalizeEmployer("U.S. Steel"), "US STEEL");
   assert.equal(normalizeEmployer(""), "");
   assert.equal(normalizeEmployer(null), "");
+  assert.equal(normalizeEmployer("Moody’s Corporation"), normalizeEmployer("Moody's Corporation"));
 });
 
 test("isNonEmployer recognizes FEC non-employer boilerplate", () => {

@@ -17,7 +17,7 @@ export function normalizeEmployer(s) {
   let v = String(s || "")
     .toUpperCase()
     .replace(/\./g, "")        // "L.P." -> "LP", "U.S." -> "US"
-    .replace(/[,''()\/]/g, " ")
+    .replace(/[,'’()\/]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
   if (v.startsWith("THE ")) v = v.slice(4);
