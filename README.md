@@ -1,9 +1,10 @@
 # seespan-data
 
 The data pipeline for the [SeeSpan](https://github.com/lamarrg/seespan) Chrome
-extension. It builds the two datasets the extension reads — **campaign
-contributions** and **congressional stock trades** — from official public
-sources, and publishes them as JSON the extension fetches over a CDN.
+extension. It builds the four datasets the extension reads — **campaign
+contributions**, **congressional stock trades**, **committee memberships**,
+and **stock-ticker policy sectors** — from official public sources, and
+publishes them as JSON the extension fetches over a CDN.
 
 The extension itself never calls these APIs and ships no keys; all data
 collection happens here, at build time.
@@ -14,13 +15,21 @@ collection happens here, at build time.
 crosswalk.json              shared build INPUT — the bioguide spine (synced from the extension repo)
 data/                       PUBLISHED OUTPUT — what the extension fetches
   ├── contributions.json
-  └── trades.json
+  ├── trades.json
+  ├── committees.json
+  └── ticker-sectors.json
 contributions/              FEC contributions builder
   ├── build-contributions.mjs
   └── fec.js
 trades/                     House + Senate PTR trades builder
   ├── src/{build,house,senate,parse-ptr,parse-senate,crosswalk}.mjs
   └── README.md             (details on the trades pipeline + sources)
+committees/                 committee-membership builder
+  └── build-committees.mjs
+sectors/                    policy-sector taxonomy + ticker/committee classification
+  ├── taxonomy.json, sic-sectors.json, manual-tickers.json, committee-sectors.json
+  ├── build-sectors.mjs, sic.mjs, sec.mjs
+  └── employers.mjs, manual-employers.json  (donor-sector groundwork, not yet wired in — see decisions.md)
 ```
 
 ## Builders
@@ -85,8 +94,9 @@ congressional membership changes, regenerate it there and copy the file over.
 
 ## Hosting
 
-`data/contributions.json` and `data/trades.json` are served to the extension
-via jsDelivr-over-GitHub; the extension's `HOSTED_BASE_URL` points at
+All four files in `data/` (`contributions.json`, `trades.json`,
+`committees.json`, `ticker-sectors.json`) are served to the extension via
+jsDelivr-over-GitHub; the extension's `HOSTED_BASE_URL` points at
 `https://cdn.jsdelivr.net/gh/lamarrg/seespan-data@main/data`, fetches each file
 daily, caches it, and falls back to its own bundled snapshot if the host is
 unreachable.
